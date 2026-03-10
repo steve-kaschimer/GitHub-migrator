@@ -1,6 +1,6 @@
 module github.com/kuhlman-labs/github-migrator
 
-go 1.25
+go 1.25.0
 
 require (
 	github.com/github/copilot-sdk/go v0.1.18
@@ -16,7 +16,7 @@ require (
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.11.1
 	github.com/subosito/gotenv v1.6.0
-	golang.org/x/oauth2 v0.34.0
+	golang.org/x/oauth2 v0.36.0
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
 	gopkg.in/yaml.v3 v3.0.1
 	gorm.io/driver/postgres v1.6.0
